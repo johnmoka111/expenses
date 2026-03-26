@@ -1,0 +1,68 @@
+name: expense_manager
+description: Application de gestion des dépenses par John Moka
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  # UI & Fonts
+  google_fonts: ^6.1.0
+  font_awesome_flutter: ^10.6.0
+
+  # Charts
+  fl_chart: ^0.66.0
+
+  # Localization & Date
+  intl: ^0.20.2
+
+  # State Management
+  provider: ^6.1.1
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.1
+
+  # UUID
+  uuid: ^4.0.0
+
+  # CSV Export
+  csv: ^6.0.0
+
+  # Share/Save files
+  share_plus: ^7.2.1
+
+  # Animations
+  animate_do: ^3.3.4
+
+  # SVG support
+  flutter_svg: ^2.0.10+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#6C63FF"
+  adaptive_icon_foreground: "assets/icon/app_icon_fg.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icon/
+    - assets/svg/
